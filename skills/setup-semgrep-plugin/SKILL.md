@@ -8,10 +8,16 @@ Follow these steps to set up the Semgrep plugin:
 
 ## 1. Install Semgrep
 
-Check if Semgrep is installed, and install it if not:
+Check if Semgrep is installed, and install it with [uv](https://docs.astral.sh/uv/) if not:
 
 ```bash
-which semgrep || brew install semgrep
+which semgrep || uv tool install semgrep
+```
+
+If `uv` isn't installed, install it first:
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
 ## 2. Authenticate with Semgrep
@@ -48,5 +54,5 @@ semgrep --version
 
 If your version is older than 1.146.0, please update:
 ```bash
-brew upgrade semgrep
+uv tool upgrade semgrep
 ```
