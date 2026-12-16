@@ -20,6 +20,12 @@ If `uv` isn't installed, use [pipx](https://pipx.pypa.io/) instead:
 which semgrep || pipx install semgrep
 ```
 
+If neither `uv` nor `pipx` is available, fall back to Homebrew (macOS only). This is a best-effort option: the Homebrew formula is maintained on a best-effort basis and often lags behind the latest release, so prefer `uv` or `pipx` when possible.
+
+```bash
+which semgrep || brew install semgrep
+```
+
 ## 2. Authenticate with Semgrep
 
 Log in to Semgrep (this will open a browser window):
@@ -54,5 +60,5 @@ semgrep --version
 
 If your version is older than 1.146.0, please update:
 ```bash
-uv tool upgrade semgrep  # or: pipx upgrade semgrep
+uv tool upgrade semgrep  # or: pipx upgrade semgrep, or (best-effort) brew upgrade semgrep
 ```
