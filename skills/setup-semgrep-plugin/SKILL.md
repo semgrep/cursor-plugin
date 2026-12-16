@@ -28,6 +28,8 @@ If they can't, fall back to Homebrew (macOS only). This is a best-effort option:
 which semgrep || brew install semgrep
 ```
 
+If `semgrep` isn't found after installing with `uv` or `pipx`, add their tool directory to PATH with `uv tool update-shell` or `pipx ensurepath`, then restart the shell (and Cursor).
+
 ## 2. Authenticate with Semgrep
 
 Log in to Semgrep (this will open a browser window):
