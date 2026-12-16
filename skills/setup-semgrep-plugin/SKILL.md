@@ -14,10 +14,10 @@ Check if Semgrep is installed, and install it with [uv](https://docs.astral.sh/u
 which semgrep || uv tool install semgrep
 ```
 
-If `uv` isn't installed, install it first:
+If `uv` isn't installed, use [pipx](https://pipx.pypa.io/) instead:
 
 ```bash
-curl -LsSf https://astral.sh/uv/install.sh | sh
+which semgrep || pipx install semgrep
 ```
 
 ## 2. Authenticate with Semgrep
@@ -54,5 +54,5 @@ semgrep --version
 
 If your version is older than 1.146.0, please update:
 ```bash
-uv tool upgrade semgrep
+uv tool upgrade semgrep  # or: pipx upgrade semgrep
 ```
