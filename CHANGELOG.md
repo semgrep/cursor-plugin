@@ -1,4 +1,6 @@
 # Change log
+## 0.5.1
+fix: install Semgrep with uv instead of brew in setup skill
 ## 0.5.0
 feat: use Semgrep's remote MCP server
 - The plugin no longer includes a local MCP scanning tool. Scanning now runs only through the hooks.
