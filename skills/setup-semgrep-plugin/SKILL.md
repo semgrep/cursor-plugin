@@ -20,7 +20,9 @@ If `uv` isn't installed, use [pipx](https://pipx.pypa.io/) instead:
 which semgrep || pipx install semgrep
 ```
 
-If neither `uv` nor `pipx` is available, fall back to Homebrew (macOS only). This is a best-effort option: the Homebrew formula is maintained on a best-effort basis and often lags behind the latest release, so prefer `uv` or `pipx` when possible.
+If neither `uv` nor `pipx` is installed, ask the user to install one of them ([uv installation](https://docs.astral.sh/uv/getting-started/installation/), [pipx installation](https://pipx.pypa.io/stable/installation/)) and use the matching command above.
+
+If they can't, fall back to Homebrew (macOS only). This is a best-effort option: the Homebrew formula is maintained on a best-effort basis and often lags behind the latest release, so prefer `uv` or `pipx` when possible.
 
 ```bash
 which semgrep || brew install semgrep
